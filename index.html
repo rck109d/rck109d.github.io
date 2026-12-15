@@ -77,13 +77,15 @@
       padding: 1.1em 0.5em;
       color: var(--fg);
       text-decoration: none;
+      container-type: inline-size;
     }
 
     a .name {
       display: block;
-      /* Shrinks on a narrow phone just enough that the longest name, congress-stock
-         (14 characters of about 0.6em each), stays on one line. */
-      font-size: min(2.4em, calc((100vw - 68px) / 8.6));
+      /* Shrinks just enough that the longest name, congress-stock (14 characters
+         of about 0.6em each), stays on one line inside its link, at any screen
+         width. 100cqi is the width inside the link. */
+      font-size: min(2.4em, 100cqi / 8.6);
       font-weight: 700;
       line-height: 1.1;
     }
