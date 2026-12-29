@@ -82,12 +82,12 @@
 
     a .name {
       display: block;
-      /* Shrinks just enough that the longest name, congress-stock (14 characters
+      /* Shrinks just enough that the longest name, engine-sound-sim (16 characters
          of about 0.6em each), stays on one line inside its link, at any screen
          width. 100cqi is the width inside the link, which caps it on a desktop;
          on a phone the screen width less the 68px of padding caps it, which
          holds where a phone's browser gives the link's width otherwise. */
-      font-size: min(2.4em, 100cqi / 8.6, (100vw - 68px) / 8.6);
+      font-size: min(2.4em, 100cqi / 9.8, (100vw - 68px) / 9.8);
       font-weight: 700;
       line-height: 1.1;
     }
@@ -121,6 +121,12 @@
   </header>
   <main>
     <ul>
+      <li>
+        <a href="/engine-sound-sim/">
+          <span class="name">engine-sound-sim</span>
+          <span class="desc">drive nineteen simulated engines</span>
+        </a>
+      </li>
       <li>
         <a href="/velvet-prowl/">
           <span class="name">velvet-prowl</span>
