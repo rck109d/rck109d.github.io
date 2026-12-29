@@ -39,6 +39,10 @@
       font-size: clamp(20px, 2.6vw, 30px);
       line-height: 1.4;
       -webkit-font-smoothing: antialiased;
+      /* Keeps a phone from enlarging text on its own, past what the names allow. */
+      -webkit-text-size-adjust: 100%;
+      -moz-text-size-adjust: none;
+      text-size-adjust: 100%;
     }
 
     main {
@@ -82,12 +86,14 @@
 
     a .name {
       display: block;
+      white-space: nowrap; /* A hyphen would otherwise allow a break. */
       /* Shrinks just enough that the longest name, engine-sound-sim (16 characters
-         of about 0.6em each), stays on one line inside its link, at any screen
-         width. 100cqi is the width inside the link, which caps it on a desktop;
-         on a phone the screen width less the 68px of padding caps it, which
-         holds where a phone's browser gives the link's width otherwise. */
-      font-size: min(2.4em, 100cqi / 9.8, (100vw - 68px) / 9.8);
+         of up to 0.65em each; Apple's SF Mono is about 0.62em, wider than the
+         Windows fonts), fits inside its link, at any screen width. 100cqi is the
+         width inside the link, which caps it on a desktop; on a phone the screen
+         width less the 68px of padding caps it, which holds where a phone's
+         browser gives the link's width otherwise. */
+      font-size: min(2.4em, 100cqi / 10.4, (100vw - 68px) / 10.4);
       font-weight: 700;
       line-height: 1.1;
     }
